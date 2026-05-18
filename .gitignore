@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Env
+.env
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Outputs
+outputs/traces/*
+outputs/reports/*
+!outputs/traces/.gitkeep
+!outputs/reports/.gitkeep
+
+# Test
+.pytest_cache/
+.mypy_cache/
+htmlcov/
+.coverage
+
+# Docker
+*.log
